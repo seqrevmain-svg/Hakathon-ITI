@@ -1,4 +1,4 @@
-namespace Ecommerce_Hackthon.Models
+namespace HackthonITIProject.Models
 {
     public class ErrorViewModel
     {

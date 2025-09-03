@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\C#\\Ecommerce-Hackthon\\Ecommerce-Hackthon.csproj",
-      "projectName": "Ecommerce-Hackthon",
-      "projectPath": "D:\\C#\\Ecommerce-Hackthon\\Ecommerce-Hackthon.csproj",
+      "projectUniqueName": "D:\\C#\\HackthonITIProject\\HackthonITIProject.csproj",
+      "projectName": "HackthonITIProject",
+      "projectPath": "D:\\C#\\HackthonITIProject\\HackthonITIProject.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "D:\\C#\\Ecommerce-Hackthon\\obj\\",
+      "outputPath": "D:\\C#\\HackthonITIProject\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
